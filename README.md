@@ -48,7 +48,7 @@ A comprehensive metro operations management system built for KMRL (Kochi Metro R
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/MetrOps.git
+git clone https://github.com/Naveenkumar-s-24/MetrOps.git
 cd MetrOps
 ```
 
