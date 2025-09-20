@@ -1,0 +1,34 @@
+i will now clealry explain what i exactly want 
+
+1. The software should give automated updates on which train has full clearance
+2. if one train has less mileage make it work less shifts and train with correct and more mileage work more shifts 
+3. job card statuses should be genuinely updated 
+4. in branding------for example if nippon paints have given a certain amt to publish their advertisement in 10 trains for 30 days and if 15 days is fifnished and nippon paints advertisement is to be present for another 15 days as per contract.......now newly asian paints are sining a contract for 30 days advertisement in 20 trains......already nipponpaints are published for 10 trains and as per data kmrl has only 25 trains and only remaining 15 trains will be published asian paints advertisement.....then as soon as nippon paints ad period is over asian paints will be added for another 5 trains.....like this for each and every train they must be monitored and status must be automated frequently
+5. presently if a pblm occurs in mid state everyone rely on a senior or an experienced staff for a command or order and they just blindly follow what they are telling without knowing what is exact problem and what they are doing-----for example if a train is running and its mileage is depleting or it has some other internal problem they had to wait for a senior order to execute.....like this problem exists.....we had solve this 
+6. software should provide Realtime solutions for problems and should have answers for every 'what-if' situations 
+7. very importantly man power management and they had to be assigned duties genuinely....like no one should be working overtime and no one less time. Everyone should work correct times this also should work automated and seamlessly
+8. assigning of physical position of trains on depots and platforms.....currently everything is manual.....everything must me made automated and errorfree.....there should be no error
+9. decisions should be repeatable and it mjst not vary so that errors wont occurs
+10. All this info is scattered across spreadsheets, logbooks, and WhatsApp updates.
+Supervisors only have a 2-hour window (9–11 PM) to figure it out.
+They rely on manual checks and experience-based judgment.
+This makes the process:
+Opaque (nobody fully understands the logic used).
+Non-repeatable (decisions vary daily).
+High risk of mistakes.
+all this have to be solved by our software
+11. If a clearance is missed, a train may be withdrawn → hurting punctuality targets (99.5%).
+If mileage isn’t balanced, some trains wear out early → more maintenance cost.
+If branding contracts aren’t honored, advertisers penalize KMRL.
+If too much shunting is needed, energy is wasted and safety risk increases.
+every problem must be solved.......our software should have options for all this 
+12. this platform if only for kmrl workin people and not for public 
+13. all the trains must have separate options that to shown....each train's status should be shown separately
+14. and if a document or a job card or a file is uploaded we should be able to summary and see what we want......for example a job card is lenghty document and we have search for a para that tells that if that card is open or close.....but in our software if the document is uploaded it should show easily show the required data 
+15. KMRL needs a decision-support platform that can:
+Collect all inputs (from Maximo, IoT sensors, UNS data, manual overrides) in near-real time.
+Use rules + optimization algorithms to balance all the factors.
+Generate a ranked list of trains ready for service with clear reasoning and conflict alerts.
+Provide what-if simulations (e.g., “what if one train fails fitness check?”).
+Learn from past data using machine learning to improve predictions over time.
+16. everything must be automated mostly and feasible
